@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abdalla Alkahlout | E-Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#faf7f2;--surface:#fff;--ink:#1c2a2e;--muted:#5b6b70;--accent:#0f6b6b;--warm:#e2694a;--line:#e6e0d6;--soft:#eef5f3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111a1c;--surface:#182427;--ink:#eef2f0;--muted:#a3b3b6;--accent:#4fc0b8;--warm:#f08a6e;--line:#2a3a3e;--soft:#1b2d30}}
+*{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2.2rem,8vw,3.8rem)}h2{font-size:clamp(1.6rem,5vw,2.3rem)}h3{font-size:1.2rem}
+a{color:var(--accent)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-weight:500;font-size:.9rem;padding:6px 12px;border-radius:99px}
+nav a:hover{background:var(--soft);color:var(--accent)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+section{max-width:960px;margin:0 auto;padding:56px 20px}
+.hero{display:grid;gap:28px;align-items:center;padding-top:44px}
+@media(min-width:720px){.hero{grid-template-columns:1.4fr 1fr}}
+.eyebrow{color:var(--warm);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+.lead{color:var(--muted);font-size:1.1rem;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-block;padding:11px 20px;border-radius:99px;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600}
+.btn.alt{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+.photo{aspect-ratio:1;border-radius:28px;background:linear-gradient(135deg,var(--accent),var(--warm));display:grid;place-items:center;color:#fff;font-weight:600;text-align:center;padding:20px;max-width:340px;width:100%;justify-self:center}
+.grid{display:grid;gap:16px}
+@media(min-width:720px){.grid.two{grid-template-columns:1fr 1fr}.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
+.ph{border:2px dashed var(--line);border-radius:12px;display:grid;place-items:center;color:var(--muted);font-size:.85rem;text-align:center;padding:18px;min-height:120px;background:var(--soft)}
+.pic{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block;background:var(--soft)}
+.tag{display:inline-block;background:var(--soft);color:var(--accent);border-radius:99px;padding:3px 12px;font-size:.8rem;font-weight:600;margin:0 6px 6px 0}
+.sec-head p{color:var(--muted);margin-top:-.2em}
+.timeline{border-left:3px solid var(--line);margin-left:6px;padding-left:22px}
+.timeline .item{position:relative;margin-bottom:24px}
+.timeline .item::before{content:"";position:absolute;left:-30px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--warm)}
+.when{color:var(--warm);font-weight:600;font-size:.85rem}
+.contact a{display:block;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:500}
+.contact span{color:var(--muted);font-weight:400;display:block;font-size:.8rem}
+.video{aspect-ratio:16/9;border-radius:18px;display:grid;place-items:center;background:var(--soft);border:2px dashed var(--line);color:var(--muted);text-align:center;padding:20px}
+ol.q{padding-left:20px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 20px 40px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav>
+<a href="#about">About</a><a href="#achievements">Achievements</a><a href="#resume">Resume</a><a href="#projects">Projects</a><a href="#video">Video</a><a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="top">
+<div>
+<div class="eyebrow">Accounting Student · UDST</div>
+<h1>Hi, I’m Abdalla.</h1>
+<p class="lead">Second-year Accounting student at the University of Doha for Science and Technology. Disciplined, competitive and always looking for the next challenge, in class, in the gym and on the pitch.</p>
+<div class="btns"><a class="btn" href="#projects">See my projects</a><a class="btn alt" href="#contact">Get in touch</a></div>
+</div>
+<div class="photo"><span style="font-family:Fraunces,Georgia,serif;font-size:4.5rem">AA</span></div>
+</section>
+
+<section id="about">
+<div class="sec-head"><h2>About Me</h2></div>
+<div class="grid two">
+<div class="card">
+<p>I’m Abdalla Alkahlout, a second-year student majoring in Accounting at UDST. Outside of class I train bodybuilding, play football and swim, which has taught me discipline, consistency and teamwork.</p>
+<p>I’ve also worked as a freelancer buying and selling, and as a personal trainer, so I’m comfortable dealing with people and taking responsibility. I’m building my skills at university and looking forward to my first professional opportunities.</p>
+</div>
+<div class="card">
+<h3>Quick facts</h3>
+<span class="tag">Major: Accounting</span>
+<span class="tag">Year 2</span>
+<span class="tag">UDST, Qatar</span>
+<span class="tag">Self-discipline</span>
+<span class="tag">Teamwork</span>
+<span class="tag">Communication</span>
+</div>
+</div>
+</section>
+
+<section id="achievements">
+<div class="sec-head"><h2>Hobbies, Accomplishments &amp; Volunteering</h2><p>Training, sport and the things I enjoy outside class.</p></div>
+<div class="grid three">
+<div class="card"><img class="pic" style="object-position:50% 45%" src="photo-training%205.jpg" alt="Training upside down on a pull-up bar at the gym" loading="lazy"><h3 style="margin-top:14px">Bodybuilding</h3><p>I train consistently, which keeps me disciplined, focused and goal-driven in everything I do.</p></div>
+<div class="card"><img class="pic" style="object-position:50% 58%" src="photo-football%206.jpg" alt="Football pitch at night with players under floodlights" loading="lazy"><h3 style="margin-top:14px">Football &amp; Swimming</h3><p>I’m strong at both. Team sport has taught me communication and cooperation, and swimming has built my endurance.</p></div>
+<div class="card"><img class="pic" style="object-position:50% 68%" src="photo-gaming%207.jpg" alt="PlayStation home screen with a controller on the desk" loading="lazy"><h3 style="margin-top:14px">Video Games</h3><p>A way I unwind and stay competitive, and a fun way to connect and team up with friends.</p></div>
+</div>
+</section>
+
+<section id="resume">
+<div class="sec-head"><h2>Resume / CV</h2><p>Chronological, most recent first.</p></div>
+<div class="grid two">
+<div>
+<h3>Education</h3>
+<div class="timeline">
+<div class="item"><div class="when">Present · Year 2</div><strong>Accounting Major</strong><br>University of Doha for Science and Technology (UDST)</div>
+<div class="item"><div class="when">Completed</div><strong>High School Certificate</strong><br>English Modern School</div>
+</div>
+<h3>Work Experience</h3>
+<div class="timeline">
+<div class="item"><div class="when">2023 – Present</div><strong>Independent Buying &amp; Selling</strong><br>Bought and sold products independently, dealt with customers, negotiated prices and managed sales and communication on my own.</div>
+<div class="item"><div class="when">Short-term</div><strong>Sales Assistant, Electronics Shop</strong><br>Helped customers choose products, explained items, handled sales and provided good customer service.</div>
+<div class="item"><div class="when">Freelance</div><strong>Personal Trainer</strong><br>Coached clients on training and fitness.</div>
+</div>
+</div>
+<div>
+<h3>Skills</h3>
+<span class="tag">Communication</span><span class="tag">Sales</span><span class="tag">Fast learner</span><span class="tag">Teamwork</span><span class="tag">Problem solving</span>
+<h3 style="margin-top:20px">Languages</h3>
+<span class="tag">Arabic (Fluent)</span><span class="tag">English (Fluent)</span>
+<h3 style="margin-top:20px">Certifications</h3>
+<div class="timeline"><div class="item"><div class="when">Certificate</div><strong>High School Certificate</strong>, English Modern School</div></div>
+<div class="btns"><a class="btn" href="cv%202.pdf" target="_blank" rel="noopener">View full CV (PDF)</a></div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="sec-head"><h2>Project Showcase</h2></div>
+<div class="grid two">
+<article class="card">
+<span class="tag">SSHA1004 · Ethical Reasoning</span>
+<h3>Odyssey or Oblivion</h3>
+<p><strong>Summary.</strong> The purpose of this project was to identify and analyse an ethical dilemma in a movie. I chose Odyssey, discussing what happened to the characters and what could have been done differently. The scope covered applying the ethical principles taught in class to judge each decision. The outcome was a clear analysis that proposed the best solution to the dilemma and showed how ethical reasoning leads to better results.</p>
+<p><strong>Key takeaways.</strong> The main challenge was finding the best solution and outcome for the dilemma. I learned to think rationally, weigh options using ethical principles and reach the best possible outcome, a skill that supports sound decisions in both my studies and my future career.</p>
+<a class="btn alt" href="odyssey-or-oblivion%203.pdf" target="_blank" rel="noopener">Open project document (PDF)</a>
+</article>
+<article class="card">
+<span class="tag">EFFL1003 · Experiential Learning &amp; Entrepreneurship</span>
+<h3>TechShards</h3>
+<p><strong>Summary.</strong> The purpose of this project was to create an innovation that helps UDST students, using the occupational and spiritual approach. Our team designed TechShard, a smart student card with built-in AI that supports academic success. The scope covered developing the idea and explaining how the card supports students in their university life. The outcome was a unique product concept showing how a small gadget can make a real difference to students.</p>
+<p><strong>Key takeaways.</strong> The main challenge was thinking of the most unique way to help students with their university life. I learned that a small gadget, built on a few original ideas, can help students significantly, and that creativity is a key entrepreneurial skill.</p>
+<a class="btn alt" href="techshard-project%204.pdf" target="_blank" rel="noopener">Open project document (PDF)</a>
+</article>
+</div>
+</section>
+
+<section id="video">
+<div class="sec-head"><h2>Video Presentation</h2><p>2–5 minutes, in my own words.</p></div>
+<div class="video">Embed or upload your video here</div>
+<h3 style="margin-top:22px">What I cover</h3>
+<ol class="q">
+<li>A brief introduction to myself</li>
+<li>Why I chose to study at UDST</li>
+<li>My current academic program</li>
+<li>Why I chose it and what interests me about it</li>
+<li>A challenge I faced and how I overcame it</li>
+<li>The HR trend that interests me most</li>
+</ol>
+</section>
+
+<section id="contact">
+<div class="sec-head"><h2>Contact</h2></div>
+<div class="card contact">
+<a href="mailto:60320891@udst.edu.qa"><span>Email</span>60320891@udst.edu.qa</a>
+<a href="https://www.linkedin.com/in/abdalla-kahlout-372709387" target="_blank" rel="noopener"><span>LinkedIn</span>linkedin.com/in/abdalla-kahlout-372709387</a>
+
+</div>
+</section>
+
+<footer>© 2026 Abdalla Alkahlout · HRMG1001 E-Portfolio · University of Doha for Science and Technology</footer>
+</body>
+</html>
